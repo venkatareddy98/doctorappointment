@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create account | MediCare</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="auth-wrap">
+
+        <section class="auth-card">
+
+            <div class="auth-mark">✚</div>
+
+            <span class="eyebrow">GET STARTED</span>
+
+            <h1>Create your account.</h1>
+
+            <p class="muted">
+                A simpler way to take care of your health.
+            </p>
+
+            <form id="register-form" class="form">
+
+                <label>
+                    Full name
+
+                    <input
+                        type="text"
+                        name="name"
+                        placeholder="Your full name"
+                        required
+                        minlength="2"
+                        autocomplete="name"
+                    >
+                </label>
+
+                <label>
+                    Email address
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="you@example.com"
+                        required
+                        autocomplete="email"
+                    >
+                </label>
+
+                <label>
+                    Password
+
+                    <input
+                        type="password"
+                        name="password"
+                        placeholder="At least 6 characters"
+                        required
+                        minlength="6"
+                        autocomplete="new-password"
+                    >
+                </label>
+
+                <button class="btn btn-primary full" type="submit">
+                    Create account
+                    <span>→</span>
+                </button>
+
+                <p class="form-message" aria-live="polite"></p>
+
+            </form>
+
+            <p class="auth-switch">
+                Already have an account?
+                <a href="login.html">Log in</a>
+            </p>
+
+            <p class="demo-note">
+                Demo frontend: do not use a real password.
+            </p>
+
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

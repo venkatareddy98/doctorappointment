@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book appointment | MediCare</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="wrap page-main narrow">
+
+        <div class="page-intro">
+            <span class="eyebrow">YOUR NEXT STEP</span>
+
+            <h1>
+                Book an <span>appointment.</span>
+            </h1>
+
+            <p>
+                Choose your doctor and preferred appointment time.
+            </p>
+        </div>
+
+        <section class="booking-card">
+
+            <div id="selected-doctor" class="selected-doctor"></div>
+
+            
+<form id="booking-form" class="form booking-form">
+
+    <label>
+        Patient name
+
+        <input
+            type="text"
+            id="patient-name"
+            name="patientName"
+            placeholder="Enter patient name"
+            required
+            minlength="2"
+        >
+    </label>
+
+    <label>
+        Choose a doctor
+
+        <select id="booking-doctor" name="doctorId" required>
+            <option value="">Select a doctor</option>
+        </select>
+    </label>
+
+    <div class="form-row">
+
+        <label>
+            Appointment date
+
+            <input
+                type="date"
+                id="booking-date"
+                name="date"
+                required
+            >
+        </label>
+
+        <label>
+            Available time
+
+            <select id="booking-time" name="time" required>
+                <option value="">Select a time</option>
+            </select>
+        </label>
+
+    </div>
+
+    <label>
+        Reason for visit
+        <span class="optional">(optional)</span>
+
+        <textarea
+            name="reason"
+            rows="3"
+            placeholder="Briefly describe what you'd like help with"
+        ></textarea>
+    </label>
+
+    <button class="btn btn-primary full" type="submit">
+        Confirm appointment
+        <span>→</span>
+    </button>
+
+    <p class="form-message" aria-live="polite"></p>
+
+</form>
+
+
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

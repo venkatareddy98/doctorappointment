@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Log in | MediCare</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div id="site-header"></div>
+
+    <main class="auth-wrap">
+
+        <section class="auth-card">
+
+            <div class="auth-mark">✚</div>
+
+            <span class="eyebrow">WELCOME BACK</span>
+
+            <h1>Good to see you.</h1>
+
+            <p class="muted">
+                Log in to manage your healthcare journey.
+            </p>
+
+            <form id="login-form" class="form">
+
+                <label>
+                    Email address
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="you@example.com"
+                        required
+                        autocomplete="email"
+                    >
+                </label>
+
+                <label>
+                    Password
+
+                    <input
+                        type="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        required
+                        minlength="6"
+                        autocomplete="current-password"
+                    >
+                </label>
+
+                <button class="btn btn-primary full" type="submit">
+                    Log in
+                    <span>→</span>
+                </button>
+
+                <p class="form-message" aria-live="polite"></p>
+
+            </form>
+
+            <p class="auth-switch">
+                New to MediCare?
+                <a href="register.html">Create an account</a>
+            </p>
+
+            <p class="demo-note">
+                Demo frontend: account details are stored in this browser only.
+            </p>
+
+        </section>
+
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
